@@ -29,16 +29,16 @@ _This would not only save time but would enable the interface to be less technic
 
 ***
 ## **Details**
-Here are some details for the implementation of the idea. They are subject to change as per the discussion:<br>
-1) _**Login Page:**_ Where Peace Corps and Peace Corps Volunteers can sign in/sign up. PCVs current location would be mapped to their GPS coordinates automatically as the login.<br><br>
-2) _**Profile Pages:**_ Seperate profile pages for Peace Corps and the PCVs.<br>   **PCV:** PCVs would be able to see their personal information and the occupants they have served.<br> 
+Here are some details for the implementation of the idea. They are subject to change as per the discussion. Following might be the main modules for the project:<br>
+1) _**Login Module:**_ This module would allow Peace Corps and Peace Corps Volunteers to sign in/sign up. PCVs GPS coordinates would be automatically updated whenever they login/logout.<br><br>
+2) _**Profile Module:**_ This module would support seperate profile pages for Peace Corps and the PCVs.<br>   **PCV:** PCVs would be able to see their personal information and the occupants they have served.<br> 
 **Peace Corps:** Peace Corps would be able to see their personal information and PVCs under them.<br><br>
-3) _**Action Page:**_ PCV can record the details of the deaf occupant and the kind of service to be provided which would be stored in the database.<br><br>
-4) _**Global Page:**_ Shows various locations with map-pins, indicating deaf occupants, which can be clicked to checkout the progress of the service provided.<br><br>
-5) _**Progress Pages:**_ Seperate progress pages for PCV and Peace Corps.<br>
+3) _**Action Module:**_ This module would allow PCV to record the details of the deaf occupant and the kind of service to be provided which would be stored in the database.<br><br>
+4) _**Global Module:**_ This module would show various locations with map-pins, indicating deaf occupants, which can be clicked to checkout the progress of the service provided.<br><br>
+5) _**Progress Module**_ This module would provide seperate progress pages for PCV and Peace Corps.<br>
 **PCV**: Status of service facilitated to the occupant registered by the volunteer. Also he/she would be able to see the already registered occupants who might be in need of service again.<br>
 **Peace Corps**: Occupants to be served by the volunteers under him/her and the occupants already served by his/her volunteers.<br><br>
-6) _**Add/Remove PCVs**_: Page for Peace Corps to add or remove PCVs under them.<br>
+6) _**Add/Remove PCVs Module**_: This module would allow Peace Corps to add or remove PCVs under them.<br>
 
 ***
 ##**Timeline**
