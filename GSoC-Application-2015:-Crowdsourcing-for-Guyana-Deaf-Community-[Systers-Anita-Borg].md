@@ -29,6 +29,7 @@ _This would not only save time but would enable the interface to be less technic
 
 ***
 ## **Details**
+Here are some details for the implementation of the idea. They are subject to change as per the discussion:<br>
 1) _**Login Page:**_ Where Peace Corps and Peace Corps Volunteers can sign in/sign up. PCVs current location would be mapped to their GPS coordinates automatically as the login.<br><br>
 2) _**Profile Pages:**_ Seperate profile pages for Peace Corps and the PCVs.<br>   **PCV:** PCVs would be able to see their personal information and the occupants they have served.<br> 
 **Peace Corps:** Peace Corps would be able to see their personal information and PVCs under them.<br><br>
