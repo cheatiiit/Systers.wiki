@@ -20,7 +20,7 @@ I have been using git, because of my involvement in the sympy project. I'm still
 ## **Solution**
 Looking through [2], I would start with the approach proposed on the lines of Ushahidi Project where PCV onsite will be able to gather data via GPS device or laptop and record information on each location they determine a deaf occupant. This information would be displayed on a web page for PCVs to see and to facilitate the needs of the deaf occupants. Their action would be reported back to Peace Corps.
 
-This solution would then be extended to make the process more user-friendly in the following ways:
+This solution would then be extended to make the process more user-friendly in the following ways:<br>
 1) Pushing preodic map-notifications when a previously attended occupuant might be in need of service again.<br> PCV can set timers for such notifications for example a deaf school might require new sports equipements after an year, PCV in-charge can set the notification accordingly for another PCV to help the occupant after an year.<br>
 2) Letting an onsite PCV know about an already registered deaf occupant who might be in need of service.
 This system can be made more effect by choosing a PCV nearest to the occupant based on GPS coordinates(Shortest Path) and allocating him/her the job<br>
