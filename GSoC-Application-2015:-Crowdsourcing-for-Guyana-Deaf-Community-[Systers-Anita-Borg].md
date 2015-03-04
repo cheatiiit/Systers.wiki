@@ -46,7 +46,7 @@ To be decided. Would add after first-round of discussion. :)
 
 ***
 ##**FrameWork**
-I have started working on Kohana PHP but there is not much support for the framework in terms of tutorials, documentation etc available online which might limit the scope of the project. It would be great if we can move towards frameworks like Django or Ruby on Rails. Apart from this Web APIs such as ArcGis which is Javascript API would make the interface more client side dependent hence reducing the reliance on web connections in remote areas. 
+I have started working on Kohana PHP but there is not much support for the framework in terms of tutorials, documentation etc available online which might limit the scope of the project. It would be great if we can move towards frameworks like Django or Rails. Apart from this Web APIs such as ArcGis which is Javascript API would make the interface more client side dependent hence reducing the reliance on web connections in remote areas. 
 
 ***
 ##**Bibliography**
