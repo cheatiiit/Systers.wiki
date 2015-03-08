@@ -43,8 +43,9 @@ Here are some details for the implementation of the idea. They are subject to ch
 ***
 ##**Timeline**
 Timeline for the project would be as follows which is subject to change after initial round of discussion:
-<pre>
-19th May  - 25th May     Initial Setup and Configuration. Building the login page with authentication.
+<table>
+<tr><td>
+19th May  - 25th May</td> <td>    Initial Setup and Configuration. Building the login page with authentication.</td></table>
 26th June - 1st June     Fully functioning login module with password reset options
 1st June                 Project Major Milestone: Fully functional register/login mechanism
 9th June  - 15h June     Database Setup for PCV and PCV Profile page Layout
@@ -59,7 +60,7 @@ Timeline for the project would be as follows which is subject to change after in
 4th Aug - 10th Aug               Refactor code segments, clean code, solve unexpected issues, bugfixes.
 11th Aug - 22nd Aug              Write documentation, provide contribution guidelines.
 22nd Aug                         Final Evaluation
-</pre>
+
 
 ***
 ##**FrameWork**
