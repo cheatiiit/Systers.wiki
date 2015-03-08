@@ -47,7 +47,7 @@ Timeline for the project would be as follows which is subject to change after in
 <tr><td width="30%">
 19th May  - 25th May</td> <td>    Initial Setup and Configuration. Starts working on the login page.</td></tr><tr><td>
 26th June - 1st June     </td><td>Works on login module with advance options such as forgot password, password reset etc.</td></tr><tr><td>
-1st June               </td><td>  **Project Major Milestone:** Fully functional Register/Login mechanism</td></tr><tr><td>
+1st June               </td><td>  <b>Project Major Milestone:</b> Fully functional Register/Login mechanism</td></tr><tr><td>
 9th June  - 15h June   </td><td>   Works on Setting-up a database with schemas to support PCV and Peace Corps functionality. Also start with PCV Profile Page Layout</td></tr><tr><td>
 16th June - 29th June     </td><td>        Gets PCV and Peace Corps Profile Page ready</td></tr><tr><td>
 27th June               </td><td>         <b>Mid Evaluation</b> With Login and Profile Module Fully-functional</td></tr><tr><td>
