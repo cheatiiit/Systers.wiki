@@ -45,21 +45,21 @@ Here are some details for the implementation of the idea. They are subject to ch
 Timeline for the project would be as follows which is subject to change after initial round of discussion:
 <table>
 <tr><td width="30%">
-19th May  - 25th May</td> <td>    Initial Setup and Configuration. Building the login page with authentication.</td></tr><tr><td>
-26th June - 1st June     </td><td>Fully functioning login module with password reset options</td></tr><tr><td>
-1st June               </td><td>  Project Major Milestone: Fully functional register/login mechanism</td></tr><tr><td>
-9th June  - 15h June   </td><td>   Database Setup for PCV and PCV Profile page Layout</td></tr><tr><td>
-16th June - 29th June     </td><td>        Peace Corps Profile Page layout</td></tr><tr><td>
+19th May  - 25th May</td> <td>    Initial Setup and Configuration. Building the login page.</td></tr><tr><td>
+26th June - 1st June     </td><td>Works on login module with advance options such as forgot password, password reset etc.</td></tr><tr><td>
+1st June               </td><td>  Project Major Milestone: Fully functional Register/Login mechanism</td></tr><tr><td>
+9th June  - 15h June   </td><td>   Works on Setting-up a database with schemas to support PCV and Peace Corps functionality. Also start with PCV Profile Page Layout</td></tr><tr><td>
+16th June - 29th June     </td><td>        Gets PCV and Peace Corps Profile Page ready</td></tr><tr><td>
 27th June               </td><td>          Mid Evaluation With Login and Profile Module Fully-functional</td></tr><tr><td>
-30th June - 6th July     </td><td>         Works on Action module which would update profile page for every action taken</td></tr><tr><td>
-7th July - 13th July     </td><td>         Starts working on Global page layout, using interactive-client-side script.</td></tr><tr><td>
-14th July - 20th July  </td><td>           Global page layout integrated to database.</td></tr><tr><td>
-21st July - 27th July     </td><td>        Progress page for PCV and Peace Corps</td></tr><tr><td>
+30th June - 6th July     </td><td>         Works on Action module which would update profile page for every action taken by PCV</td></tr><tr><td>
+7th July - 13th July     </td><td>         Starts working on Global page layout, using interactive-client-side script, would try to integrate AngularJS.</td></tr><tr><td>
+14th July - 20th July  </td><td>           Gets Global page layout working.</td></tr><tr><td>
+21st July - 27th July     </td><td>        Completes Progress page for PCV and Peace Corps</td></tr><tr><td>
 27th July                </td><td>         Project Major Milestone: Fully functional Action, Global and Progress Module</td></tr><tr><td>
 28th July - 3rd Aug      </td><td>         Works on Add and Remove PCV module</td></tr><tr><td>
 4th Aug - 10th Aug      </td><td>          Refactor code segments, clean code, solve unexpected issues, bugfixes.</td></tr><tr><td>
 11th Aug - 22nd Aug      </td><td>         Write documentation, provide contribution guidelines.</td></tr><tr><td>
-22nd Aug             </td><td>             Final Evaluation</td></tr></table>
+22nd Aug             </td><td>             Final Evaluation with all modules working</td></tr></table>
 
 
 ***
