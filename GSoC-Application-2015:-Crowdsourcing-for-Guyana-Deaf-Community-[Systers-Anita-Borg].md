@@ -44,10 +44,10 @@ Here are some details for the implementation of the idea. They are subject to ch
 ##**Timeline**
 Timeline for the project would be as follows which is subject to change after initial round of discussion:
 <pre>
-19th May - 25th May              Initial Setup and Configuration. Building the login page with authentication.
-26th June - 1st June             Fully functioning login module with password reset options
-1st June                         Project Major Milestone: Fully functional register/login mechanism
-9th June - 15h June              Database Setup for PCV and PCV Profile page Layout
+19th May  - 25th May     Initial Setup and Configuration. Building the login page with authentication.
+26th June - 1st June     Fully functioning login module with password reset options
+1st June                 Project Major Milestone: Fully functional register/login mechanism
+9th June  - 15h June     Database Setup for PCV and PCV Profile page Layout
 16th June - 29th June            Peace Corps Profile Page layout
 27th June                        Mid Evaluation With Login and Profile Module Fully-functional
 30th June - 6th July             Works on Action module which would update profile page for every action taken
