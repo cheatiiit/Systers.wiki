@@ -8,11 +8,11 @@
 
 ***
 ## **Background**
-I am a fourth year Computer Science student at International Institute of Information and Technology, Hyderabad, India. I love to take challenges in various fields. I have worked as Google Summer of Code Intern (2013) for Sympy (Python based Computer Algebra System)[1] and have also worked with YouTube Live team as Google Software Engineering Intern (2014) at , Cambridge, USA. <br>During my google internship I came to know about GHC and Anita Borg Insitute. Though I couldn't be a part of the conference last summer because of prior commitments, I became really interested in the kind of work taken up at Systers, specially because of the impact people bring using this platform. 
+I am a fourth year Computer Science student at International Institute of Information and Technology, Hyderabad, India. I love to take challenges in various fields. I have worked as Google Summer of Code Intern (2013) for Sympy (Python based Computer Algebra System)[1] and have also worked with YouTube Live team as Google Software Engineering Intern (2014) at Cambridge, USA. <br>During my google internship I came to know about GHC and Anita Borg Insitute. I couldn't be a part of the conference last summer because of prior commitments but I became really interested in the kind of work taken up at Systers, specially because of the impact people bring using this platform. 
 
 ***
 ## **Skill Set**
-I've done coding in several high-level languages (C, C++, C#, Python, Java); What I like most about Python is the simplicity and readability of the language which allow for what I find to be very elegant programs. I have worked on python based web development softwares like Web2py (MVC Model). I have also started getting acquainted with Django and Ruby on Rails. I got an oppurtunity to build a website with database support for immigration company in php as part of course project.
+I've done coding in several high-level languages (C, C++, C#, Python, Java). What I like most about Python is the simplicity and readability of the language which allow for what I find to be very elegant programs. I have worked on python based web development softwares like Web2py (MVC Model). I have also started getting acquainted with Django and Ruby on Rails. I got an oppurtunity to build a website with database support for immigration company in php as part of course project.
 
 I have been using git, because of my involvement in the sympy project. I'm still learning the little tricks for the version control. 
 
