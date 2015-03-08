@@ -45,7 +45,7 @@ Here are some details for the implementation of the idea. They are subject to ch
 Timeline for the project would be as follows which is subject to change after initial round of discussion:
 <table>
 <tr><td width="30%">
-19th May  - 25th May</td> <td>    Initial Setup and Configuration. Building the login page.</td></tr><tr><td>
+19th May  - 25th May</td> <td>    Initial Setup and Configuration. Starts working on the login page.</td></tr><tr><td>
 26th June - 1st June     </td><td>Works on login module with advance options such as forgot password, password reset etc.</td></tr><tr><td>
 1st June               </td><td>  Project Major Milestone: Fully functional Register/Login mechanism</td></tr><tr><td>
 9th June  - 15h June   </td><td>   Works on Setting-up a database with schemas to support PCV and Peace Corps functionality. Also start with PCV Profile Page Layout</td></tr><tr><td>
