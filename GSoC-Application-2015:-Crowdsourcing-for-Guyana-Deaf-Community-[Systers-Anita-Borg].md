@@ -50,16 +50,16 @@ Timeline for the project would be as follows which is subject to change after in
 1st June               </td><td>  **Project Major Milestone:** Fully functional Register/Login mechanism</td></tr><tr><td>
 9th June  - 15h June   </td><td>   Works on Setting-up a database with schemas to support PCV and Peace Corps functionality. Also start with PCV Profile Page Layout</td></tr><tr><td>
 16th June - 29th June     </td><td>        Gets PCV and Peace Corps Profile Page ready</td></tr><tr><td>
-27th June               </td><td>         ** Mid Evaluation** With Login and Profile Module Fully-functional</td></tr><tr><td>
+27th June               </td><td>         <b>Mid Evaluation</b> With Login and Profile Module Fully-functional</td></tr><tr><td>
 30th June - 6th July     </td><td>         Works on Action module which would update profile page for every action taken by PCV</td></tr><tr><td>
 7th July - 13th July     </td><td>         Starts working on Global page layout, using interactive-client-side script, would try to integrate AngularJS.</td></tr><tr><td>
 14th July - 20th July  </td><td>           Gets Global page layout working.</td></tr><tr><td>
 21st July - 27th July     </td><td>        Completes Progress page for PCV and Peace Corps</td></tr><tr><td>
-27th July                </td><td>         **Project Major Milestone:** Fully functional Action, Global and Progress Module</td></tr><tr><td>
+27th July                </td><td>        <b> Project Major Milestone:</b> Fully functional Action, Global and Progress Module</td></tr><tr><td>
 28th July - 3rd Aug      </td><td>         Works on Add and Remove PCV module</td></tr><tr><td>
 4th Aug - 10th Aug      </td><td>          Refactor code segments, clean code, solve unexpected issues, bugfixes.</td></tr><tr><td>
 11th Aug - 22nd Aug      </td><td>         Write documentation, provide contribution guidelines.</td></tr><tr><td>
-22nd Aug             </td><td>          **   Final Evaluation** with all modules working</td></tr></table>
+22nd Aug             </td><td>            <b>Final Evaluation</b> with all modules working</td></tr></table>
 
 
 ***
