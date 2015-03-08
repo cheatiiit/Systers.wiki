@@ -44,7 +44,7 @@ Here are some details for the implementation of the idea. They are subject to ch
 ##**Timeline**
 Timeline for the project would be as follows which is subject to change after initial round of discussion:
 <table>
-<tr><td>
+<tr><td width="30%">
 19th May  - 25th May</td> <td>    Initial Setup and Configuration. Building the login page with authentication.</td></tr><tr><td>
 26th June - 1st June     </td><td>Fully functioning login module with password reset options</td></tr><tr><td>
 1st June               </td><td>  Project Major Milestone: Fully functional register/login mechanism</td></tr><tr><td>
